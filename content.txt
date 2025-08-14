@@ -1,0 +1,38 @@
+ /*
+        const [name, setName] = useState('Angelo');
+        const [count, setCount] = useState(0);
+    
+        const handleNameChange = () => {
+            const names = ['Alice', 'Bob', 'Charlie'];
+            const int = Math.floor(Math.random() * names.length);
+            setName(names[int]);
+        }
+    
+        const handleClick = () => {
+            console.log('You cliked it')
+        }
+    
+        const handleClick2 = (name) => {
+            console.log(`${name} cliked it`)
+        }
+    
+        const handleClick3 = (e) => {
+            console.log(e.target.innerText)
+        }
+    
+        const handleCount = () => {
+            setCount(count + 1)
+            alert(count)
+        }
+    */
+
+                {/*
+            <p onDoubleClick={handleClick}>Hello {name}!</p>
+
+            <button onClick={handleNameChange}>Load Name</button>
+            <button onClick={handleCount}>Load Count</button>
+
+            <button onClick={handleClick}>Click It</button>
+            <button onClick={() => handleClick2('Angelo')}>Click It</button>
+            <button onClick={(e) => handleClick3(e)}>Click It</button>
+*/}
